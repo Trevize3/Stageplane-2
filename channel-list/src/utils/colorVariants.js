@@ -1,0 +1,32 @@
+export const colorVariants = {
+  'blue-500': {
+    bg: 'bg-blue-500',
+    shadow: 'shadow-[0_0_10px_rgba(59,130,246,0.4)]',
+    buttonHover: 'hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-500/10',
+    channelBg: 'bg-blue-50 dark:bg-blue-500/10',
+    channelBorder: 'border-blue-100 dark:border-blue-500/20',
+    channelText: 'text-blue-600 dark:text-blue-400',
+    channelHoverBg: 'hover:bg-blue-50/30 dark:hover:bg-blue-900/10',
+    channelHoverText: 'hover:text-blue-500',
+  },
+  'orange-500': {
+    bg: 'bg-orange-500',
+    shadow: 'shadow-[0_0_10px_rgba(249,115,22,0.4)]',
+    buttonHover: 'hover:text-orange-600 dark:hover:text-orange-400 hover:bg-orange-50 dark:hover:bg-orange-500/10',
+    channelBg: 'bg-orange-50 dark:bg-orange-500/10',
+    channelBorder: 'border-orange-100 dark:border-orange-500/20',
+    channelText: 'text-orange-600 dark:text-orange-400',
+    channelHoverBg: 'hover:bg-orange-50/30 dark:hover:bg-orange-900/10',
+    channelHoverText: 'hover:text-orange-500',
+  },
+  'purple-500': {
+    bg: 'bg-purple-500',
+    shadow: 'shadow-[0_0_10px_rgba(168,85,247,0.4)]',
+    buttonHover: 'hover:text-purple-600 dark:hover:text-purple-400 hover:bg-purple-50 dark:hover:bg-purple-500/10',
+    channelBg: 'bg-purple-50 dark:bg-purple-500/10',
+    channelBorder: 'border-purple-100 dark:border-purple-500/20',
+    channelText: 'text-purple-600 dark:text-purple-400',
+    channelHoverBg: 'hover:bg-purple-50/30 dark:hover:bg-purple-900/10',
+    channelHoverText: 'hover:text-purple-500',
+  },
+}
