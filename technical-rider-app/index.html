@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Rider</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Technical Rider</h1>
+            <div>
+                <button id="dark-mode-toggle">Toggle Dark Mode</button>
+                <button id="export-pdf">Export to PDF</button>
+            </div>
+        </header>
+        <main>
+            <div id="instrument-list"></div>
+            <div id="stage-plan-editor">
+                <h2>Stage Plan</h2>
+                <div id="stage" class="dropzone"></div>
+            </div>
+        </main>
+        <div id="fab-container">
+            <button class="fab" id="add-instrument-fab">+</button>
+        </div>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="modal-backdrop" class="hidden"></div>
+    <div id="modal" class="hidden">
+        <div id="modal-content">
+            <h2 id="modal-title"></h2>
+            <form id="modal-form"></form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
