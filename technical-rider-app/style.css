@@ -1,0 +1,199 @@
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+main {
+    margin-bottom: 20px;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+.band-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.band-info-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#channel-list, #band-info, #stage-plot {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.instrument {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.instrument-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.instrument-header input {
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    flex-grow: 1;
+}
+
+.channel {
+    display: grid;
+    grid-template-columns: 50px 1fr 1fr 1fr auto;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.channel input, .channel select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+body.printing button,
+body.printing #fab-container {
+    display: none;
+}
+
+body.printing input,
+body.printing select,
+body.printing textarea {
+    border: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+body.printing #channel-list,
+body.printing #band-info,
+body.printing #stage-plot {
+    box-shadow: none;
+    border: 1px solid #ccc;
+}
+
+body.printing {
+    background-color: #fff;
+    color: #000;
+}
+
+.channel .channel-number {
+    font-weight: bold;
+    text-align: center;
+}
+
+button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+.remove-btn {
+    background-color: #dc3545;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+}
+
+#fab-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+#export-pdf-btn {
+    background-color: #007bff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+#export-pdf-btn:hover {
+    background-color: #0056b3;
+}
+
+.stage-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    aspect-ratio: 16/9;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+}
+
+.stage-canvas {
+    width: 100%;
+    height: 100%;
+}
+.stage-elements-palette {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e9e9e9;
+    border-radius: 5px;
+}
+
+.stage-element {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #d0d0d0;
+    margin-right: 10px;
+    border-radius: 3px;
+    cursor: grab;
+}
+
+.element-properties {
+    margin-top: 15px;
+}
+
+.element-properties input {
+    display: block;
+    width: calc(100% - 20px);
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
