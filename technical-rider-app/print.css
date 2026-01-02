@@ -1,0 +1,32 @@
+/* print.css */
+
+/* Hide all buttons and interactive elements */
+button, #fab-container {
+    display: none !important;
+}
+
+/* Remove borders and shadows from inputs and containers */
+input, select, textarea {
+    border: none !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+#channel-list, #band-info, #stage-plot {
+    box-shadow: none !important;
+    border: 1px solid #ccc; /* Add a simple border for definition */
+}
+
+/* Ensure text is visible and clean */
+body {
+    background-color: #fff !important;
+    color: #000 !important;
+}
+
+/* Ensure the stage plot canvas is rendered as an image */
+.stage-canvas {
+    border: none !important;
+}

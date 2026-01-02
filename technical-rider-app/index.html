@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Rider App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+    <header>
+        <h1>Technical Rider</h1>
+    </header>
+    <main id="band-info-container">
+        <div id="band-info">
+            <h2>Band Information</h2>
+            <div class="band-info-grid">
+                <input type="text" id="band-name" data-key="name" placeholder="Band Name" class="band-info-input">
+                <input type="text" id="contact-name" data-key="contactName" placeholder="Contact Name" class="band-info-input">
+                <input type="email" id="contact-email" data-key="contactEmail" placeholder="Contact Email" class="band-info-input">
+                <input type="tel" id="contact-phone" data-key="contactPhone" placeholder="Contact Phone" class="band-info-input">
+            </div>
+        </div>
+    </main>
+    <main id="channel-list-container">
+        <div id="channel-list">
+            <h2>Channel List</h2>
+            <div id="instruments-container"></div>
+            <button id="add-instrument-btn">Add Instrument</button>
+        </div>
+    </main>
+    <main id="stage-plot-container">
+        <div id="stage-plot">
+            <h2>Stage Plot</h2>
+            <div id="stage" class="stage-container">
+                <canvas id="stage-canvas" class="stage-canvas"></canvas>
+            </div>
+            <div id="stage-elements-palette" class="stage-elements-palette"></div>
+            <div id="element-properties" class="element-properties"></div>
+        </div>
+    </main>
+    <div id="fab-container">
+        <button id="export-pdf-btn">PDF</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
